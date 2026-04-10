@@ -1,0 +1,110 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  transition: 0.3s;
+}
+
+/* TEMAS */
+.light {
+  background: #f4f4f4;
+  color: #333;
+}
+
+.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* LOGIN */
+#login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #ff9800;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* APP */
+#app {
+  display: none;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #ff9800;
+  color: white;
+}
+
+/* PERFIL */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+/* CONTROLES */
+.controls {
+  padding: 10px;
+}
+
+/* COMIDA */
+.food-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.dark .card {
+  background: #333;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* ANIMACIÓN */
+.fade {
+  animation: fadeIn 1s;
+}
+
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}

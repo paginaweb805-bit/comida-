@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>FoodApp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="light">
+
+<!-- LOGIN -->
+<div id="login">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Nombre">
+  <input type="password" id="password" placeholder="Contraseña">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+<header>
+  <h2>🍔 FoodApp</h2>
+
+  <div class="profile">
+    <img id="profilePic" src="https://via.placeholder.com/50">
+    <div>
+      <div id="name">Usuario</div>
+      <small id="nickname">@nick</small>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="changeTheme()">Cambiar color</button>
+  <button onclick="changeName()">Cambiar nombre</button>
+  <input type="file" onchange="changePhoto(event)">
+</div>
+
+<!-- LISTA DE COMIDA -->
+<div class="food-list" id="foodList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
